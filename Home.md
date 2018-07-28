@@ -14,3 +14,10 @@
 ### On information overwhelming
 - Getting things done
 - Zen habits
+
+### Layers of inception
+- outdated or not updated stuff
+- technology churn
+- fresh stuff
+- very important stuff
+- things to remind
