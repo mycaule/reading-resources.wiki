@@ -6,6 +6,12 @@
 - github stars >> export
 - goodreads.com >> export
 
+### Feeds of Social Media
+
+- GitHub trends https://github.com/trending/scala?since=daily
+- Meetup activity
+- Open source https://github.com/collections/open-source-organizations
+
 ### Site generators
 
 - https://www.scala-sbt.org/sbt-site/getting-started.html
@@ -21,3 +27,4 @@
 - fresh stuff
 - very important stuff
 - things to remind
+- following trends
